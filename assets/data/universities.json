@@ -1,0 +1,159 @@
+[
+  {
+    "name": "Guliston davlat pedagogika instituti",
+    "region": "Sirdaryo viloyati",
+    "history": [
+      { "year": "2023-2024", "grant": 150.3, "contract": 129.9 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 141.6 }
+    ]
+  },
+  {
+    "name": "Chirchiq davlat pedagogika instituti",
+    "region": "Toshkent viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 153.1, "contract": 145.4 },
+      { "year": "2023-2024", "grant": 155.9, "contract": 134.6 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 147.7 }
+    ]
+  },
+  {
+    "name": "Termiz davlat pedagogika instituti",
+    "region": "Surxondaryo viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 154.9, "contract": 140.8 },
+      { "year": "2023-2024", "grant": 139.0, "contract": 130.3 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 134.0 }
+    ]
+  },
+  {
+    "name": "O‘zbekiston-Finlandiya pedagogika instituti",
+    "region": "Samarqand viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 150.7, "contract": 137.6 },
+      { "year": "2023-2024", "grant": 167.0, "contract": 140.7 },
+      { "year": "2024-2025", "grant": 173.6, "contract": 165.9 }
+    ]
+  },
+  {
+    "name": "Jizzax davlat pedagogika universiteti",
+    "region": "Jizzax viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 156.3, "contract": 140.6 },
+      { "year": "2023-2024", "grant": 167.0, "contract": 137.1 },
+      { "year": "2024-2025", "grant": 170.3, "contract": 144.1 }
+    ]
+  },
+  {
+    "name": "Buxoro davlat pedagogika instituti",
+    "region": "Buxoro viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 147.2, "contract": 121.7 },
+      { "year": "2023-2024", "grant": 165.9, "contract": 139.8 },
+      { "year": "2024-2025", "grant": 172.5, "contract": 151.5 }
+    ]
+  },
+  {
+    "name": "Denov tadbirkorlik va pedagogika instituti",
+    "region": "Surxondaryo viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 134.4, "contract": 116.1 },
+      { "year": "2023-2024", "grant": 132.9, "contract": 118.1 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 134.9 }
+    ]
+  },
+  {
+    "name": "Urganch davlat pedagogika instituti",
+    "region": "Xorazm viloyati",
+    "history": [
+      { "year": "2023-2024", "grant": 168.1, "contract": 152.1 },
+      { "year": "2024-2025", "grant": 175.8, "contract": 167.0 }
+    ]
+  },
+  {
+    "name": "Nukus davlat pedagogika instituti",
+    "region": "Qoraqalpog‘iston Respublikasi",
+    "history": [
+      { "year": "2022-2023", "grant": 143.8, "contract": 116.4 },
+      { "year": "2023-2024", "grant": 143.7, "contract": 123.8 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 135.1 }
+    ]
+  },
+  {
+    "name": "Namangan davlat pedagogika instituti",
+    "region": "Namangan viloyati",
+    "history": [
+      { "year": "2023-2024", "grant": 173.6, "contract": 146.0 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 141.1 }
+    ]
+  },
+  {
+    "name": "Toshkent davlat pedagogika universiteti",
+    "region": "Toshkent shahri",
+    "history": [
+      { "year": "2022-2023", "grant": 158.1, "contract": 140.8 },
+      { "year": "2023-2024", "grant": 157.2, "contract": 137.4 },
+      { "year": "2024-2025", "grant": 171.4, "contract": 162.4 }
+    ]
+  },
+  {
+    "name": "Qoraqolpoq davlat universiteti",
+    "region": "Qoraqalpog‘iston Respublikasi",
+    "history": [
+      { "year": "2022-2023", "grant": 142.2, "contract": 125.9 },
+      { "year": "2023-2024", "grant": 133.5, "contract": 102.9 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 135.4 }
+    ]
+  },
+  {
+    "name": "Farg‘ona davlat universiteti",
+    "region": "Farg‘ona viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 165.0, "contract": 146.6 },
+      { "year": "2023-2024", "grant": 172.5, "contract": 149.7 },
+      { "year": "2024-2025", "grant": 171.4, "contract": 155.3 }
+    ]
+  },
+  {
+    "name": "Andijon davlat pedagogika instituti",
+    "region": "Andijon viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 151.0, "contract": 139.0 },
+      { "year": "2023-2024", "grant": 172.5, "contract": 164.8 },
+      { "year": "2024-2025", "grant": 171.4, "contract": 162.6 }
+    ]
+  },
+  {
+    "name": "Shahrisabz davlat pedagogika instituti",
+    "region": "Qashqadaryo viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 150.3, "contract": 128.9 },
+      { "year": "2023-2024", "grant": 162.2, "contract": 143.4 }
+    ]
+  },
+  {
+    "name": "Qo‘qon davlat pedagogika instituti",
+    "region": "Farg‘ona viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 157.9, "contract": 144.9 },
+      { "year": "2023-2024", "grant": 165.0, "contract": 141.4 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 142.0 }
+    ]
+  },
+  {
+    "name": "Navoiy davlat pedagogika instituti",
+    "region": "Navoiy viloyati",
+    "history": [
+      { "year": "2022-2023", "grant": 170.1, "contract": 140.8 },
+      { "year": "2023-2024", "grant": 168.1, "contract": 156.5 },
+      { "year": "2024-2025", "grant": 170.3, "contract": 165.9 }
+    ]
+  },
+  {
+    "name": "Qoraqalpoq davlat universiteti Chimboy Fakulteti",
+    "region": "Qoraqalpog‘iston Respublikasi",
+    "history": [
+      { "year": "2023-2024", "grant": 100.2, "contract": 0.0 },
+      { "year": "2024-2025", "grant": 169.2, "contract": 128.5 }
+    ]
+  }
+]

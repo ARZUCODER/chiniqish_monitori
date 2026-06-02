@@ -1,0 +1,640 @@
+[
+  {
+    "question": "O'rta Osiyo hududlarini bosib olishga harakat qilgan dastlabki fors podshosini toping.",
+    "variants": [
+      "Doro I",
+      "Kir II",
+      "Doro III",
+      "Kambiz II"
+    ],
+    "correct_index": 1,
+    "explanation": "Kir II (Cyrus II) mil. avv. VI asrda O'rta Osiyoga yurish qilgan birinchi fors podshosi."
+  },
+  {
+    "question": "O'zbekistonda 2000-yil 30-avgustda ta'sis etilgan ordenni toping.",
+    "variants": [
+      "\"Jaloliddin Manguberdi\"",
+      "\"Amir Temur\"",
+      "\"Alisher Navoiy\"",
+      "\"Mustaqillik\""
+    ],
+    "correct_index": 0,
+    "explanation": "Jaloliddin Manguberdi ordeni 2000-yil 30-avgustda ta'sis etilgan."
+  },
+  {
+    "question": "Qoraxoniylar davlatida viloyatlarni kimlar boshqargan?",
+    "variants": [
+      "eloqxonlar",
+      "kutvol",
+      "arslonxon",
+      "amid"
+    ],
+    "correct_index": 0,
+    "explanation": "Qoraxoniylar davlatida viloyatlarni eloqxonlar boshqargan."
+  },
+  {
+    "question": "\"Fozil odamlar shahri\" asari muallifini toping.",
+    "variants": [
+      "Ahmad al-Farg'oniy",
+      "Abu Nasr Farobiy",
+      "Muhammad ibn Muso al-Xorazmiy",
+      "Abu Ali ibn Sino"
+    ],
+    "correct_index": 1,
+    "explanation": "Abu Nasr Farobiy \"Fozil odamlar shahri\" asarining muallifidir."
+  },
+  {
+    "question": "2007-yilda Respublikamizda qaysi shaharning 2000 yillik yubileyi nishonlangan?",
+    "variants": [
+      "Termiz",
+      "Qarshi",
+      "Marg'ilon",
+      "Toshkent"
+    ],
+    "correct_index": 2,
+    "explanation": "2007-yilda Marg'ilon shahrining 2000 yilligi nishonlangan."
+  },
+  {
+    "question": "Buxoro yaqinidagi Jo'ybor qishlog'ida yashovchi shayx Muhammad Islom ko'magida Buxoro taxtini egallagan shaxsni toping. (XVI asr)",
+    "variants": [
+      "Abulfayzxon",
+      "Abdullaxon II",
+      "Abulg'oziyxon",
+      "Amir Nasrullo"
+    ],
+    "correct_index": 1,
+    "explanation": "Abdullaxon II shayx Muhammad Islom ko'magida taxtga o'tirgan."
+  },
+  {
+    "question": "Rossiya imperiyasining Buxoro amirligidagi birinchi vakilining qarorgohi qaysi shaharda joylashgan edi?",
+    "variants": [
+      "Kattaqo'rg'on",
+      "Buxoro",
+      "Kogon",
+      "Samarqand"
+    ],
+    "correct_index": 2,
+    "explanation": "Rossiya imperiyasining siyosiy agentligi Kogon (Yangi Buxoro) shahrida joylashgan edi."
+  },
+  {
+    "question": "II jahon urushi yillarida vatandoshimiz Zebo G'aniyeva qaysi shaharni himoya qilishda ko'rsatgan mardligi va jasorati uchun \"Qizil Bayroq\" ordeni bilan mukofotlangan?",
+    "variants": [
+      "Stalingrad",
+      "Smolensk",
+      "Moskva",
+      "Leningrad"
+    ],
+    "correct_index": 2,
+    "explanation": "Zebo G'aniyeva Moskva mudofaasida qatnashgan."
+  },
+  {
+    "question": "Qadimda O'rta Osiyoda mavjud bo'lgan qaysi dinda inson vafot etganda marhumning jasadini yerga ko'mish, olovda kuydirish, suvga tashlab yuborish taqiqlangan?",
+    "variants": [
+      "qam",
+      "buddaviylik",
+      "zardushtiylik",
+      "moniylik"
+    ],
+    "correct_index": 2,
+    "explanation": "Zardushtiylik dinida 4 unsurni (yer, suv, olov, havo) ifloslantirmaslik uchun jasadlar maxsus daxmalarga qo'yilgan."
+  },
+  {
+    "question": "Quyida sanab o'tilgan shaxslardan qaysi biri O'zbekiston Kompartiyasi Markaziy Komitetining birinchi sekretari vazifasida faoliyat yuritmagan?",
+    "variants": [
+      "Amin Niyozov",
+      "Nuriddin Muhitdinov",
+      "Mahmudxo'ja Behbudiy",
+      "Sobir Kamolov"
+    ],
+    "correct_index": 2,
+    "explanation": "Mahmudxo'ja Behbudiy jadidchilik harakati namoyandasi bo'lib, sovet davrida rahbarlik lavozimida ishlamagan (1919 yilda qatl etilgan)."
+  },
+  {
+    "question": "\"Afrosiyob qo'rg'oni\" asarining muallifini aniqlang.",
+    "variants": [
+      "V.Vyatkin",
+      "N.Vasilevskiy",
+      "A.Jenkinson",
+      "X.Vamberi"
+    ],
+    "correct_index": 0,
+    "explanation": "V.L. Vyatkin Samarqanddagi arxeologik qazishmalar, xususan Afrosiyob bo'yicha ishlari bilan mashhur."
+  },
+  {
+    "question": "Ilk o'rta asrlarda Xorazmni boshqargan sulolani belgilang. (IV-X asrlar)",
+    "variants": [
+      "Temuriylar",
+      "Anushteginiylar",
+      "Saljuqiylar",
+      "Afrig'iylar"
+    ],
+    "correct_index": 3,
+    "explanation": "IV-X asrlarda Xorazmda Afrig'iylar sulolasi hukmronlik qilgan."
+  },
+  {
+    "question": "Quyidagi hukmdorlardan qaysi biri Nodirshoh bilan Buxoro xonligining Eronga taslim bo'lish shartlari haqidagi shartnomani imzolagan?",
+    "variants": [
+      "Subhonqulixon",
+      "Abulfayzxon",
+      "Imomqulixon",
+      "Ubaydullaxon"
+    ],
+    "correct_index": 1,
+    "explanation": "1740-yilda Abulfayzxon Nodirshohga taslim bo'lish shartnomasini imzolagan."
+  },
+  {
+    "question": "XIX asrda qaysi shahar bir-biridan devor bilan ajralib turuvchi ikki qismga – Ichan qal'a va Dishan qal'aga bo'lingan?",
+    "variants": [
+      "Hazorasp",
+      "Ellikqal'a",
+      "Yangi Urganch",
+      "Xiva"
+    ],
+    "correct_index": 3,
+    "explanation": "Xiva shahri Ichan qal'a (ichki shahar) va Dishan qal'a (tashqi shahar) qismlaridan iborat bo'lgan."
+  },
+  {
+    "question": "Qaysi davlatda mahkama xizmatchilari arab, fors tillarini puxta egallagan, Qur'onni va shariatning asosiy qoidalarini yaxshi biladigan, turli fanlardan xabardor bo'lgan savodli aslzodalardan tanlab olingan?",
+    "variants": [
+      "Qarluqlar davlatida",
+      "Somoniylar davlatida",
+      "O'g'uzlar davlatida",
+      "Turk xoqonligida"
+    ],
+    "correct_index": 1,
+    "explanation": "Somoniylar davlatida devon xizmatchilariga yuqori talablar qo'yilgan."
+  },
+  {
+    "question": "Qo'qon xonligi o'rnida Turkiston general-gubernatorligi tarkibiga kiruvchi qaysi viloyat tashkil qilingan?",
+    "variants": [
+      "Farg'ona",
+      "Andijon",
+      "Toshkent",
+      "Sirdaryo"
+    ],
+    "correct_index": 0,
+    "explanation": "1876-yilda Qo'qon xonligi tugatilib, o'rnida Farg'ona viloyati tashkil etilgan."
+  },
+  {
+    "question": "Amir Temur 1398-1399-yillarda qaysi hududga harbiy yurish qilgan?",
+    "variants": [
+      "Hindistonga",
+      "Rossiyaga",
+      "Xitoyga",
+      "Oltin O'rdaga"
+    ],
+    "correct_index": 0,
+    "explanation": "Amir Temur 1398-1399 yillarda Hindistonga yurish qilgan."
+  },
+  {
+    "question": "Qaysi hukmdor davrida Xitoy hukumati Qo'qonning Sharqiy Turkistonda yuritadigan savdo ishlarini taqiqlagan?",
+    "variants": [
+      "Norbo'tabiy",
+      "Abdurahimbiy",
+      "Muhammad Alixon",
+      "Umarxon"
+    ],
+    "correct_index": 3,
+    "explanation": "Umarxon davrida Xitoy bilan munosabatlar keskinlashib, savdo taqiqlangan, keyinchalik Jahongirto'ra qo'zg'oloni bilan bog'liq voqealar bo'lgan."
+  },
+  {
+    "question": "O'rta Osiyoda vujudga kelgan qaysi ta'limot(tariqat) taraqqiyotiga keyingi asrlarda Alisher Navoiy, Abdurahmon Jomiy, Xo'ja Ahror kabi buyuk allomalar katta hissa qo'shdilar?",
+    "variants": [
+      "Kubroviya",
+      "Naqshbandiya",
+      "Moturidiya",
+      "Yassaviya"
+    ],
+    "correct_index": 1,
+    "explanation": "Naqshbandiya tariqati rivojiga Navoiy, Jomiy va Xo'ja Ahror Valiy katta hissa qo'shganlar."
+  },
+  {
+    "question": "1936-yil qaysi shaharda o'zbek musiqa va vokal san'atining rivojlanishida muhim rol o'ynagan davlat konservatoriyasi ochilgan?",
+    "variants": [
+      "Buxoroda",
+      "Xivada",
+      "Farg'onada",
+      "Toshkentda"
+    ],
+    "correct_index": 3,
+    "explanation": "Toshkent davlat konservatoriyasi 1936-yilda tashkil etilgan."
+  },
+  {
+    "question": "Qaysi Xiva xoni Rossiya imperiyasi bilan Gandimiyon shartnomasini imzolagan?",
+    "variants": [
+      "Said Abdulla",
+      "Asfandiyorxon",
+      "Muhammad Rahimxon I",
+      "Muhammad Rahimxon II"
+    ],
+    "correct_index": 3,
+    "explanation": "1873-yilgi Gandimiyon shartnomasini Muhammad Rahimxon II (Feruz) imzolagan."
+  },
+  {
+    "question": "2002-yilda Respublikamizda qaysi shaharning 2500 yillik yubileyi keng nishonlangan?",
+    "variants": [
+      "Marg'ilon",
+      "Termiz",
+      "Qarshi",
+      "Xiva"
+    ],
+    "correct_index": 1,
+    "explanation": "2002-yilda Termiz shahrining 2500 yilligi nishonlangan."
+  },
+  {
+    "question": "Mir Arab madrasasi qaysi sulola hukmronligi davrida barpo etilgan?",
+    "variants": [
+      "shayboniylar",
+      "mang'itlar",
+      "minglar",
+      "ashtarxoniylar"
+    ],
+    "correct_index": 0,
+    "explanation": "Mir Arab madrasasi XVI asrda Shayboniylar davrida (Ubaydullaxon tomonidan) qurilgan."
+  },
+  {
+    "question": "Mil. avv. 1-ming yillikda O'rta Osiyoda qaysi din keng tarqalgan?",
+    "variants": [
+      "islom",
+      "zardushtiylik",
+      "nasroniylik",
+      "moniylik"
+    ],
+    "correct_index": 1,
+    "explanation": "Miloddan avvalgi 1-ming yillikda Zardushtiylik dini keng tarqalgan."
+  },
+  {
+    "question": "Zaiflashib borayotgan Qang' davlatidan birinchi bo'lib ajralib chiqqan hududni toping.",
+    "variants": [
+      "Eloq",
+      "Xorazm",
+      "Farg'ona",
+      "Choch"
+    ],
+    "correct_index": 1,
+    "explanation": "Qang' davlatidan birinchi bo'lib Xorazm ajralib chiqqan deb hisoblanadi."
+  },
+  {
+    "question": "Misdan yasalgan mehnat qurollarining tosh qurollar bilan birgalikda ishlatilish davri nima deb ataladi?",
+    "variants": [
+      "neolit",
+      "eneolit",
+      "mezolit",
+      "bronza"
+    ],
+    "correct_index": 1,
+    "explanation": "Eneolit (mis-tosh) davrida mis va tosh qurollar birga ishlatilgan."
+  },
+  {
+    "question": "O'zbekiston Respublikasi Prezidentining 2017-yil 23-iyundagi qarori asosida qaysi shaharda Islom madaniyati markazi tashkil etildi?",
+    "variants": [
+      "Buxoroda",
+      "Samarqandda",
+      "Qo'qonda",
+      "Toshkentda"
+    ],
+    "correct_index": 3,
+    "explanation": "Toshkent shahrida O'zbekistondagi Islom madaniyati markazi tashkil etildi."
+  },
+  {
+    "question": "Chig'atoy ulusiga Movarounnahrdan tashqari yana qaysi hududlar kirgan?",
+    "variants": [
+      "Xorazm va Xuroson",
+      "Xuroson va Mozandaron",
+      "Yettisuv va Sharqiy Turkiston",
+      "Eron va Iroq"
+    ],
+    "correct_index": 2,
+    "explanation": "Chig'atoy ulusiga Movarounnahr, Yettisuv (Semirechye) va Sharqiy Turkiston (Qashqar) kirgan."
+  },
+  {
+    "question": "XIX asr oxirida Turkiston o'lkasida jadidchilik g'oyalarining keng yoyilishida qaysi gazeta muhim o'rin tutgan?",
+    "variants": [
+      "\"Uchqun\"",
+      "\"Tarjimon\"",
+      "\"Taraqqiy\"",
+      "\"Xurshid\""
+    ],
+    "correct_index": 1,
+    "explanation": "Ismoil G'aspralining \"Tarjimon\" gazetasi jadidchilik g'oyalarini tarqatishda muhim rol o'ynagan."
+  },
+  {
+    "question": "XVII asrda Xivaning qaysi hukmdori davrida parokandalik yuqori nuqtaga yetgan?",
+    "variants": [
+      "Sherg'ozixon",
+      "Eltuzarxon",
+      "Arab Muhammadxon",
+      "Muhammad Aminxon"
+    ],
+    "correct_index": 2,
+    "explanation": "Arab Muhammadxon davrida o'zaro nizolar va parokandalik kuchaygan."
+  },
+  {
+    "question": "Qadimda Oltoyning g'arbida, so'ngra Irtish daryosining o'rta oqimida yashagan qadimiy turkiy qabilani toping.",
+    "variants": [
+      "toxarlar",
+      "o'g'uzlar",
+      "qarluqlar",
+      "qoraxitoylar"
+    ],
+    "correct_index": 2,
+    "explanation": "Qarluqlar."
+  },
+  {
+    "question": "Qoraqalpoqlarning XVII asr oxiri – XVIII asr boshlarida barpo etilgan shahrini aniqlang.",
+    "variants": [
+      "Taxta",
+      "Chimboy",
+      "Mo'ynoq",
+      "Xonqa"
+    ],
+    "correct_index": 1,
+    "explanation": "Chimboy shahri XVII asr oxiri - XVIII asr boshlarida barpo etilgan."
+  },
+  {
+    "question": "Quyidagilardan qaysi biri XX asrning birinchi yarmida tashkil topgan?",
+    "variants": [
+      "Qo'qon xonligi",
+      "Turkiston ASSR",
+      "Xiva xonligi",
+      "Buxoro amirligi"
+    ],
+    "correct_index": 1,
+    "explanation": "Turkiston ASSR (1918-yilda tuzilgan) XX asrning birinchi yarmiga to'g'ri keladi. Xonliklar ancha avval tuzilgan."
+  },
+  {
+    "question": "Mustaqillik yillarida quyidagi qaysi vatandoshimizning 600 yillik yubileyi nishonlangan?",
+    "variants": [
+      "Xoja Ahror Valiy",
+      "Najmiddin Kubro",
+      "Ahmad al-Farg'oniy",
+      "Imom Abu Iso at-Termiziy"
+    ],
+    "correct_index": 0,
+    "explanation": "Xoja Ahror Valiyning 600 yilligi 2004 yilda nishonlangan."
+  },
+  {
+    "question": "1896-yil qaysi shaharda birinchi gimnaziya ochilib, unda zamonaviy fanlar va kundalik turmushda zarur bo'ladigan bilimlar o'qitilgan?",
+    "variants": [
+      "Toshkentda",
+      "Buxoroda",
+      "Nukusda",
+      "Samarqandda"
+    ],
+    "correct_index": 0,
+    "explanation": "Toshkentda."
+  },
+  {
+    "question": "1990-yilda kim boshchiligida O'zbekistonning yangi Konstitutsiyasi loyihasini tayyorlash bo'yicha komissiya tuzilgan?",
+    "variants": [
+      "Saloy Madaminov",
+      "Inomjon Usmonxo'jayev",
+      "Islom Karimov",
+      "Rafiq Nishonov"
+    ],
+    "correct_index": 2,
+    "explanation": "Islom Karimov."
+  },
+  {
+    "question": "O'zbekiston Respublikasi Oliy Majlisining yuqori palatasi qanday ataladi?",
+    "variants": [
+      "Prezident apparati",
+      "Oliy Kengash",
+      "Qonunchilik palatasi",
+      "Senat"
+    ],
+    "correct_index": 3,
+    "explanation": "Senat."
+  },
+  {
+    "question": "Mil. avv. VII-IV asrlarda O'rta Osiyo jangchilarining quroli – jangovar oybolta ... deb atalgan.",
+    "variants": [
+      "bargustvon",
+      "ossuariy",
+      "akinak",
+      "sagaris"
+    ],
+    "correct_index": 3,
+    "explanation": "Sagaris."
+  },
+  {
+    "question": "1336-1405-yillarda yashagan tarixiy shaxsni aniqlang.",
+    "variants": [
+      "Amir Temur",
+      "Mirzo Ulug'bek",
+      "Alisher Navoiy",
+      "Zahiriddin Muhammad Bobur"
+    ],
+    "correct_index": 0,
+    "explanation": "Amir Temur 1336-1405 yillarda yashagan."
+  },
+  {
+    "question": "1428-yil \"O'zbek ulusi\" deb atalgan davlatga asos solgan shaxsni aniqlang.",
+    "variants": [
+      "Davlatshayx",
+      "Muhammad Shayboniyxon",
+      "Abu Said",
+      "Abulxayrxon"
+    ],
+    "correct_index": 3,
+    "explanation": "Abulxayrxon."
+  },
+  {
+    "question": "O'zbekiston SSR poytaxti bo'lgan shaharni toping. (1925-1930-yillar.)",
+    "variants": [
+      "Samarqand",
+      "Qo'qon",
+      "Xiva",
+      "Jizzax"
+    ],
+    "correct_index": 0,
+    "explanation": "Samarqand."
+  },
+  {
+    "question": "Shayboniy Asfandiyorxon 1623-yil kimning yordamida Xiva xonligi taxtini egallagan?",
+    "variants": [
+      "Buxoro xoni Imomqulixon",
+      "Eron shohi Abbos I",
+      "Qo'qon xoni Erdonabiy",
+      "Afg'oniston hukmdori Mahmud"
+    ],
+    "correct_index": 1,
+    "explanation": "Eron shohi Abbos I yordamida."
+  },
+  {
+    "question": "\"Movarounnahr\" atamasining ma'nosi qaysi javobda to'g'ri berilgan?",
+    "variants": [
+      "\"daryoning narigi tomoni\"",
+      "\"bo'ysunish, itoat etish\"",
+      "\"qirg'oq bo'yida yashovchilar\"",
+      "\"ezgu amallar haqida xabar beruvchi\""
+    ],
+    "correct_index": 0,
+    "explanation": "\"daryoning narigi tomoni\"."
+  },
+  {
+    "question": "Movarounnahrda mo'g'ullar hukmronligi davrida joriy etilgan kalon (a) va qopchur (b) soliqlari haqidagi ma'lumotlar mos ravishda berilgan javobni aniqlang. 1) ziroatchilardan olinadigan yer solig'i; 2) hunarmand va savdogarlardan undiriladigan soliq; 3) chorvadorlardan olinadigan soliq; 4) davlat xazinasi uchun olinadigan oziq-ovqat solig'i.",
+    "variants": [
+      "a-1, b-4",
+      "a-1, b-3",
+      "a-2, b-3",
+      "a-2, b-4"
+    ],
+    "correct_index": 1,
+    "explanation": "Kalon - ziroatchilardan olinadigan soliq (1), Qopchur - chorvadorlardan olinadigan soliq (3)."
+  },
+  {
+    "question": "1919-yil bo'lib o'tgan Parij konferensiyasida Xitoy qanday talablar bilan ishtirok etgan? 1) Shandun orolini ozod qilish; 2) Tinch okean havzasidagi o'z orollariga egalik qilish huquqlarini kafolatlash; 3) Xitoyning suvereniteti va hududiy yaxlitligini tan olish; 4) Vyetnamni Xitoyga birlashtirish",
+    "variants": [
+      "2, 3",
+      "1, 3",
+      "1, 4",
+      "2, 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Xitoy Shandunni qaytarish va suverenitetni talab qilgan (1 va 3)."
+  },
+  {
+    "question": "Fransiyada Direktoriya boshqaruvi davrida (1795-1799) unga qaram respublikaga aylantirilgan davlatni belgilang.",
+    "variants": [
+      "Gollandiya",
+      "Bolgariya",
+      "Buyuk Britaniya",
+      "Rossiya"
+    ],
+    "correct_index": 0,
+    "explanation": "Gollandiya (Bataviya respublikasi)."
+  },
+  {
+    "question": "Rossiyada 1861-yilgi islohotga ko'ra, dehqon shu vaqtgacha hukumat qarorida belgilanganidan ko'proq miqdordagi yerdan foydalanib kelgan bo'lsa, uning ortiqchasi pomeshchikka o'tkazilgan. Bunday yerlar nima deb atalgan?",
+    "variants": [
+      "chek yer",
+      "vikup",
+      "otrezok",
+      "oprichnina"
+    ],
+    "correct_index": 2,
+    "explanation": "Otrezok (kesib olingan yerlar)."
+  },
+  {
+    "question": "Quyidagilardan Sovet davlatining qatag'onlik siyosati davrida 1938-yil 4-oktabr kuni Toshkent shahri atrofida otib tashlangan vatandoshlarimizni aniqlang. 1) Usmon Nosir; 2) Abdulla Qodiriy; 3) Abdulhamid Cho'lpon; 4) Munavvarqori Abdurashidxonov; 5) Abdurauf Fitrat",
+    "variants": [
+      "1, 3, 5",
+      "2, 3, 5",
+      "1, 2, 4",
+      "2, 3, 4"
+    ],
+    "correct_index": 1,
+    "explanation": "Abdulla Qodiriy, Cho'lpon va Fitrat 1938 yil oktyabrda otilgan."
+  },
+  {
+    "question": "1950-yil 1-sentabrda O'zbekiston Kompartiyasi markaziy Komiteti byurosida “O'zbekiston Fanlar akademiyasining ishi to'g'risida”gi masalasi ko'rilib, unda akademiya olimlaridan kimlar nohaq ravishda qoralangan? 1) Abdusamad Boboxo'jayev; 2) Munavvarqori Abdurashidxonov; 3) Vohid Zohidov; 4) Olim Aminov; 5) Mahmud Hodiyev; 6) Abdurahmon Orazayev.",
+    "variants": [
+      "1, 3, 5",
+      "2, 4, 6",
+      "2, 5, 6",
+      "1, 3, 4"
+    ],
+    "correct_index": 3,
+    "explanation": "Vohid Zohidov, Olim Aminov va boshqalar qatag'onga uchragan. Munavvarqori avvalroq vafot etgan."
+  },
+  {
+    "question": "Qaysi atama mustamlakachi davlatlarning o'zgalar hududini, bozorlarini, xom ashyo manbalarini bosib olishga, siyosiy va iqtisodiy ta'sir doiralarini kengaytirishga qaratilgan siyosatini anglatadi?",
+    "variants": [
+      "antisemitizm",
+      "koalitsiya",
+      "ekspansiya",
+      "anneksiya"
+    ],
+    "correct_index": 2,
+    "explanation": "Ekspansiya."
+  },
+  {
+    "question": "Nuqtalar o'rniga mos keladigan javobni toping. O'rta asrlar: 1) Somoniylar davlatida – fals; 2) Vizantiya imperiyasida – numisma; 3) Xitoyda - ...",
+    "variants": [
+      "iyen",
+      "syan",
+      "dirham",
+      "marka"
+    ],
+    "correct_index": 1,
+    "explanation": "Xitoyda 'syan' (qian) tangalari ishlatilgan."
+  },
+  {
+    "question": "Quyidagilardan Andijondagi Dukchi eshon qo'zg'oloni haqidagi to'g'ri ma'lumotlar berilgan javobni toping. 1) mustamlakachi hukumat tomonidan qo'zg'olonni bostirish uchun polkovnik Ivanov boshchiligidagi harbiy kuchlar yuborilgan; 2) Tojikqishloqdagi telegraf simlarining qirqib tashlanishi bilan qo'zg'olon boshlanib ketgan; 3) Nikolay II tomonidan N.Korolkov zimmasiga qo'zg'olonchilarni batamom yo'q qilishga qaratilgan jazo ekspeditsiyasiga shaxsan rahbarlik qilish vazifasi topshirilgan; 4) aholining mingboshilar saylovlaridagi noroziligi oshkora qo'zg'olonga aylanib ketgan.",
+    "variants": [
+      "2, 3",
+      "1, 4",
+      "1, 3",
+      "2, 4"
+    ],
+    "correct_index": 2,
+    "explanation": "Ivanov boshchiligidagi kuchlar yuborilgan (1) va N. Korolkovga jazo ekspeditsiyasi topshirilgan (3)."
+  },
+  {
+    "question": "Rossiyaning fuqarolar urushida g'alaba qozonishi uchun mamlakat barcha resurslarini safarbar qilishning favqulodda tizimi qanday atalgan?",
+    "variants": [
+      "\"davlat sotsializmi\"",
+      "\"harbiy kommunizm\" siyosati",
+      "\"qizil terror\"",
+      "\"NEP\""
+    ],
+    "correct_index": 1,
+    "explanation": "Harbiy kommunizm."
+  },
+  {
+    "question": "Quyidagilardan XIX asrning birinchi choragida barpo etilgan me'moriy inshootni aniqlang.",
+    "variants": [
+      "Norbo'tabiy madrasasi",
+      "Daxmayi shohon",
+      "Hokim Oyim madrasasi",
+      "Xudoyorxon saroyi"
+    ],
+    "correct_index": 2,
+    "explanation": "Hakim Oyim madrasasi XIX asr boshlarida (Umarxon davrida) qurilgan."
+  },
+  {
+    "question": "Ispaniyada 1923-yil sentabrda general Migel Primo de Rivera tomonidan uyushtirilgan davlat to'ntarishi natijasida qanday o'zgarishlar amalga oshirilgan? 1) barcha vazirlar va gubernatorlar harbiylardan tayinlandi; 2) Ispan falangasi tashkil etildi; 3) parlament tarqatib yuborildi; 4) ko'plab partiyalar faoliyati taqiqlandi; 5) yangi konstitutsiya loyihasi tayyorlandi; 6) mamlakatda faoliyat yuritayotgan fashistik tashkilotlarning faoliyati taqiqlandi.",
+    "variants": [
+      "2, 3, 4",
+      "1, 3, 4",
+      "2, 5, 6",
+      "1, 5, 6"
+    ],
+    "correct_index": 1,
+    "explanation": "Primo de Rivera parlamenti tarqatdi (3), partiyalarni taqiqladi (4) va harbiylar hukumatini tuzdi (1)."
+  },
+  {
+    "question": "Xiva xonligida qo'shbegi lavozimidagi amaldorga qanday vazifalar yuklangan? (XVIII asr oxiri – XIX asr boshlari) 1) xonning maxfiy maslahatchisi bo'lgan; 2) maxfiy hujjatlar saqlanishi uchun javobgar bo'lgan; 3) qo'shinning holati uchun javobgar bo'lgan; 4) soliqlarning davlat xazinasiga tushishini ta'minlagan; 5) moliya ishlari uchun javobgar bo'lgan; 6) zarur bo'lganda elchilik vazifasini bajargan",
+    "variants": [
+      "2, 4, 6",
+      "3, 4, 5",
+      "1, 3, 5",
+      "1, 2, 6"
+    ],
+    "correct_index": 3,
+    "explanation": "Qo'shbegi xonning eng yaqin maslahatchisi, hujjatlar va tashqi aloqalar (elchilik) bilan shug'ullangan."
+  },
+  {
+    "question": "Ilk o'rta asrlarda Choch hukmdorlari nima deb atalgan?",
+    "variants": [
+      "amir",
+      "xon",
+      "ixshid",
+      "tudun"
+    ],
+    "correct_index": 3,
+    "explanation": "tudun."
+  },
+  {
+    "question": "Chig'atoy Movarounnahrni bevosita idora etish ishlarini kimga bergan edi?",
+    "variants": [
+      "Mahmud Torobiyga",
+      "Rofe ibn Laysga",
+      "Mahmud Yalavochga",
+      "Shamsiddin Mahbubiyga"
+    ],
+    "correct_index": 2,
+    "explanation": "Mahmud Yalavochga."
+  }
+]

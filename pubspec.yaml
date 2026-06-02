@@ -1,0 +1,77 @@
+name: chiniqish_monitori
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+24
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  firebase_core: ^3.0.0
+  firebase_auth: ^5.0.0
+  cloud_firestore: ^5.0.0
+  firebase_messaging: ^15.0.0
+  firebase_storage: ^12.0.0
+  firebase_remote_config: ^5.0.0 # <-- YANGI QO'SHILDI
+
+  easy_localization: ^3.0.3
+  provider: ^6.1.0
+  google_fonts: ^6.1.0
+  intl: ^0.20.0
+
+  cached_network_image: ^3.3.0
+  fl_chart: ^0.66.0
+  url_launcher: ^6.2.0
+  shared_preferences: ^2.2.0
+  image_picker: ^1.1.0
+  google_sign_in: ^6.2.1
+  shimmer: ^3.0.0
+  flutter_markdown: ^0.6.14
+
+
+  youtube_player_flutter: ^9.0.1
+
+  video_player: ^2.8.1
+  chewie: ^1.7.1
+  youtube_explode_dart: ^2.0.2
+  glassmorphism: ^3.0.0
+  percent_indicator: ^4.2.3
+
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  video_compress: ^3.1.2
+
+
+  google_generative_ai: ^0.4.0
+  http: ^1.2.0
+  crypto: ^3.0.3
+
+  device_info_plus: ^10.0.0
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: false
+  image_path: "assets/icon/app_logo.png"
+  min_sdk_android: 21
+  web:
+    generate: true
+    image_path: "assets/icon/app_logo.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
+    - assets/images/
+    - assets/translations/
+    - assets/data/

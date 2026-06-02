@@ -1,0 +1,444 @@
+[
+  {
+    "question": "Ajratib yoziladigan qo'shma so'zlar qatorini toping.",
+    "variants": [
+      "shu//vaqt, ming//oyoq",
+      "Tosh//DU, qop//qora",
+      "hech//qaysi, sarf//qilmoq",
+      "to'q//qizil, xush//xabar"
+    ],
+    "correct_index": 2,
+    "explanation": "'Hech qaysi' olmoshi va 'sarf qilmoq' qo'shma fe'li ajratib yoziladi."
+  },
+  {
+    "question": "Bir joyda topilsa nogoh gavhar donasi,\nCho'ntagi teshik har kim da'vo qilgan hamisha.\nUshbu she'riy parchadagi kesim(lar)ni toping.",
+    "variants": [
+      "topilsa, hamisha",
+      "donasi, hamisha",
+      "topilsa, da'vo qilgan",
+      "teshik, da'vo qilgan"
+    ],
+    "correct_index": 2,
+    "explanation": "Gapning kesimlari: 'topilsa' (shart maylidagi fe'l) va 'da'vo qilgan' (sifatdosh)."
+  },
+  {
+    "question": "Qaysi javobda berilgan so'zlar o'zaro ma'nodosh emas?",
+    "variants": [
+      "namuna, o'rnak",
+      "chopmoq, yugurmoq",
+      "xarajat, daromad",
+      "sabo, nasim"
+    ],
+    "correct_index": 2,
+    "explanation": "Xarajat va daromad so'zlari o'zaro zid ma'noli (antonim) so'zlar hisoblanadi."
+  },
+  {
+    "question": "Qaysi gapdagi barcha tinish belgilari to'g'ri qo'llangan?",
+    "variants": [
+      "Yaxshi, bolam, yaxshi! Ko'pning - nazaridan qolma.",
+      "Yurtim, dalalaring bebaho, tuprog'ing, tabarruk.",
+      "Kimki samimiy, pokdil bo'lsa, uning ishlari o'ngidan kelaveradi.",
+      "U hamma narsani; daftarni ham, kitobni ham, qalamni ham, unutgan edi."
+    ],
+    "correct_index": 2,
+    "explanation": "'Kimki... -sa' qurilmasida ergash gap bosh gapdan vergul bilan ajratiladi."
+  },
+  {
+    "question": "Og'ir so'zi \"jiddiy\", \"xavfli\" ma'nolarida qo'llangan gapni toping.",
+    "variants": [
+      "Ham ishlab, ham o'qiyman, otamga og'irim tushishini istamayman.",
+      "U o'zining og'ir o'tmishi haqida gapirar ekan, ko'zlariga yosh keldi.",
+      "Karimjon yosh bo'lsa ham, og'ir yigit ekan, hamma narsani vazminlik bilan hal qiladi.",
+      "Bu kishining kasali juda og'ir ekan, shekilli, shifokorlar ham yordam berolmadi."
+    ],
+    "correct_index": 3,
+    "explanation": "Kasallikning 'og'ir' bo'lishi uning jiddiy va xavfli ekanligini anglatadi."
+  },
+  {
+    "question": "Qaysi javobdagi so'zlar to'g'ri yozilgan?",
+    "variants": [
+      "avtomat, konsert",
+      "maqsat, baho",
+      "hamon, okeyan",
+      "xarorat, davomad"
+    ],
+    "correct_index": 0,
+    "explanation": "Avtomat va konsert so'zlari imlo qoidalariga ko'ra to'g'ri yozilgan."
+  },
+  {
+    "question": "Chiziqcha xato qo'llangan gapni toping.",
+    "variants": [
+      "Men har kuni bir necha marotaba o'z-o'zimni tergayman, maslahatlarim yetarlicha samimiymikin?",
+      "O'zbek xalqi - mehmondo'st xalq, topgan-tutganini hamisha dasturxonga to'kadi.",
+      "Tog' etaklaridagi yashil maysalar tonggi shudringdan jiqqa-ho'l bo'lgan edi.",
+      "Yonbag'irlarda rang-barang tovlanayotgan, xushbo'y atrini taratayotgan gullarga nazar tashlayman."
+    ],
+    "correct_index": 2,
+    "explanation": "'Jiqqa ho'l' birikmasi ajratib yoziladi, chiziqcha bilan emas."
+  },
+  {
+    "question": "Qaysi gapdagi ajratib ko'rsatilgan so'z uslubiy jihatdan noto'g'ri qo'llangan?",
+    "variants": [
+      "Sodiqjon dilkash, odamoxun, dilozor yigit bo'lgani uchun ham ko'pchilikka yoqar edi.",
+      "Ishda yuksalish, baxtiyor yashash va muvaffaqiyatga erishishda quyidagi ko'nikma va qobiliyatlarning o'rni yuqori.",
+      "Boshqacha qilib aytganda, baxt senga tuhfa qilib berilmaydi, sen yo'l topib uning qoshiga o'zing borasan.",
+      "Agar kishi o'z hirslaridan ustun tura olsa, o'zidagi bor nuqsonlarni yaxshi sifatlarga aylantira oladi."
+    ],
+    "correct_index": 0,
+    "explanation": "'Dilozor' so'zi ko'ngil og'ritadigan ma'nosini bildiradi, bu esa gapning ijobiy mazmuniga zid."
+  },
+  {
+    "question": "Qaysi gapda ajratib ko'rsatilgan so'z ko'chma ma'noda qo'llanmagan?",
+    "variants": [
+      "Fikrlashi sayoz odam bilan suhbatlashish ko'pincha kishining ta'bini tirriq qiladi.",
+      "Kishining ko'nglini og'ritmang, qo'pol savolga ham silliqqina javob berishni uddalang.",
+      "Bolani yumshoq o'rindiqqa o'tqazib, qo'liga nimalardir berdi.",
+      "Faqat ana shu kir maqsadga yetish uchun Alimqul bilan bitim tuzdi."
+    ],
+    "correct_index": 2,
+    "explanation": "'Yumshoq o'rindiq' birikmasida 'yumshoq' so'zi o'zining asl (to'g'ri) ma'nosida qo'llangan."
+  },
+  {
+    "question": "Qaysi gapda kelishik qo'shimchasini qo'llash bilan bog'liq uslubiy xatolik mavjud?",
+    "variants": [
+      "Jaloliddin singlisini so'nggi marta Samarqandga ko'rgan edi.",
+      "Onam kechasi uy yumushlarini bajarar, kunduzi esa dalada ishlari edilar.",
+      "Siz bilan hamsuhbat bo'lganimdan xursandman.",
+      "U ham sen kabi yoshligidan fantastik asar o'qishga qiziqardi."
+    ],
+    "correct_index": 0,
+    "explanation": "'Samarqandga' emas, balki 'Samarqandda' (o'rin-payt kelishigi) bo'lishi kerak edi."
+  },
+  {
+    "question": "Siz o'zingizni tuproq bilan tenglashtirmakchi bo'lgansiz, lekin men hozir Kumushga ham qanoatlanmay Oltinbibi deb atamoq fikriga tushdim. Ushbu parchada olmoshning necha ma'no turi qatnashgan?",
+    "variants": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "correct_index": 1,
+    "explanation": "Parchada kishilik olmoshlari (Siz, men) va o'zlik olmoshi (o'zingizni) qatnashgan (jami 2 tur)."
+  },
+  {
+    "question": "Qaysi so'zlar ravish turkumiga mansub?",
+    "variants": [
+      "kechasi, jo'rttaga",
+      "kechalari, har bir",
+      "allanima, allaqaysi",
+      "bahor, ertalab"
+    ],
+    "correct_index": 0,
+    "explanation": "'Kechasi' (payt ravishi) va 'jo'rttaga' (holat/maqsad ravishi) ravish turkumiga kiradi."
+  },
+  {
+    "question": "Qaysi gapda qo'shimcha qo'shilishi bilan bog'liq imloviy xatolik mavjud?",
+    "variants": [
+      "Bir qoshiq yoqqa ikkita tuxum sarig'ini aralashtirishni buyurdi.",
+      "Bu meva yurakka malham bo'ladi, ko'proq yeng.",
+      "Sarvi xola achchiqqina qilib mastava pishirdi.",
+      "Otga sakrab mindi-da, yeldirib ketdi."
+    ],
+    "correct_index": 0,
+    "explanation": "'Yoqqa' so'zi 'yog'ga' (yog' + ga) shaklida yozilishi kerak edi."
+  },
+  {
+    "question": "Xato yozilgan so'zlar qatorini toping.",
+    "variants": [
+      "saodat, tijorat",
+      "maorif, strategiya",
+      "maxalla, meyor",
+      "tabiat, mas'ul"
+    ],
+    "correct_index": 2,
+    "explanation": "'Mahalla' (x bilan emas) va 'me'yor' (tutuq belgisi bilan) shaklida yozilishi kerak."
+  },
+  {
+    "question": "Qaysi gapda tushum kelishigini tushirib qo'llash uslubiy jihatdan xato sanaladi?",
+    "variants": [
+      "Xatni yozib bergan odamdan bu haqida so'ramagan edim.",
+      "Ko'pchilik Leonardo da Vinchi ismini eshitganida uning mashhur suratini yodga oladi.",
+      "Varrakni uchirish menga yoqib qolganidan akamning gapiga quloq ham solmasdim.",
+      "Siz mendan nimani so'rayotganigizga aqlim yetmayapti-da."
+    ],
+    "correct_index": 1,
+    "explanation": "'Suratini' so'zidan tushum kelishigi (-ni) tushirib qoldirilsa, 'surat yodga oladi' bo'lib, ma'no buziladi."
+  },
+  {
+    "question": "Qaysi javobda holat bildiruvchi ravishlar qatori berilgan?",
+    "variants": [
+      "hamon, mardlarcha, jim",
+      "astoydil, piyoda, xayolan",
+      "birin-ketin, arang, qishin-yozin",
+      "qo'qqisdan, birdan, bugundan"
+    ],
+    "correct_index": 1,
+    "explanation": "'Astoydil', 'piyoda', 'xayolan' so'zlari holat ravishlaridir."
+  },
+  {
+    "question": "Qaysi gapda g'urur so'zi \"kibr\" ma'nosida ishlatilgan?",
+    "variants": [
+      "\"O'zbekiston\", \"Vatan\" so'zlarini hamisha g'urur bilan tilga olaman.",
+      "Kamtarin bo'l, hatto bir qadam O'tma g'urur ostonasidan.",
+      "Yoshlarimizning sportda erishayotgan yutuqlari bizga faxr va g'urur bag'ishlaydi.",
+      "O'g'lim so'zlashganda iltifotli bo'l, kishining ko'nglini og'rituvchi, g'ururiga teguvchi so'zlarni aytishdan ehtiyot bo'l."
+    ],
+    "correct_index": 1,
+    "explanation": "Bu yerda 'g'urur' so'zi manmanlik, kibr ma'nosida kelmoqda."
+  },
+  {
+    "question": "Qaysi gapda xususiyat bildiruvchi sifat qatnashgan?",
+    "variants": [
+      "Hovliga kirishimiz bilan rayhonlarning muattar hidi dimog'imizga urildi.",
+      "O'sha yili sovuq qish daraxtlarning muzlab qolishiga sabab bo'ldi.",
+      "Past devorlar ustida ham lolaqizg'aldoqlar ochilib qolgan edi.",
+      "Dorining achchiq ta'midan juda bezor bo'ldim."
+    ],
+    "correct_index": 0,
+    "explanation": "'Muattar' so'zi hidning xususiyatini ifodalovchi sifatdir."
+  },
+  {
+    "question": "Qaysi javobda qismlari qo'shib yoziladigan so'zlar berilgan?",
+    "variants": [
+      "taklif//noma, xush//xabar",
+      "hamma//vaqt, to'q//qizil",
+      "adirna//adir, Bo'z//suv",
+      "sap//sariq, och//sariq"
+    ],
+    "correct_index": 0,
+    "explanation": "'Taklifnoma' va 'xushxabar' so'zlari qo'shib yoziladi."
+  },
+  {
+    "question": "Qaysi gapda imloviy xatolik mavjud emas?",
+    "variants": [
+      "Boshiga ko'p tashvishlarni ortdirib olgan ekan-da.",
+      "U ukasini kiyintirib olgancha chiqib ketti.",
+      "U o'z do'stlaridan ortda qolmaslikka harakat qilardi.",
+      "U og'ir o'tkan bolalik yillari haqida so'zlab berdi."
+    ],
+    "correct_index": 2,
+    "explanation": "C variantida imloviy xato yo'q. A da 'orttirib', B da 'ketdi', D da 'o'tgan' bo'lishi kerak."
+  },
+  {
+    "question": "Yakka shaxsga ishora qilib hurmat ma'nosini ifodalagan siz kishilik olmoshi qatnashgan javobni aniqlang.",
+    "variants": [
+      "Rahbarimiz o'quvchilarga yuzlanib: \"Siz ertaga muzeyga borasiz\", - dedi.",
+      "Hurmatli guruhimiz a'zolari, hammamiz sizga ishonamiz.",
+      "Odamlar bilan shunday gaplashingki, do'stim, siz bilan suhbatlashishni orzu qilsinlar.",
+      "Bolalar, ehtimol, siz bu ayiqni ko'rmagandirsiz? Men uni ko'rganman."
+    ],
+    "correct_index": 2,
+    "explanation": "'Do'stim, siz...' jumlasi bitta shaxsga qaratilgan hurmat ma'nosini bildiradi."
+  },
+  {
+    "question": "Qaysi gapda qaratqich kelishigini tushirib qo'llash uslubiy jihatdan xato sanaladi?",
+    "variants": [
+      "Bu Navoiyning g'azaliga nazira tarzida yozilgan she'r edi.",
+      "Ona yerning bag'ridan unib chiqqan boychechaklar misoli nafis edi.",
+      "Otaning yuziga tik boqib gapiradigan farzandlarga bu voqea ibrat bo'lsin.",
+      "Yo'lchi yerning tosh bag'rini yorib to'nka qo'poradi."
+    ],
+    "correct_index": 3,
+    "explanation": "'Yer tosh bag'rini' deyish uslubiy xato, 'Yerning tosh bag'rini' bo'lishi shart."
+  },
+  {
+    "question": "Qaysi gapda tinish belgisi bilan bog'liq xatolik mavjud emas?",
+    "variants": [
+      "Haqiqiy olimning so'zi, o'yi, fikri va ishi bir xil bo'ladi.",
+      "Kishini g'azab yoki shunga o'xshash his egallasa; uning qabul qilgan qarori albatta noto'g'ri bo'ladi.",
+      "Shunday harakat qilingki - birovga yuk bo'lmang balki hamroh bo'ling.",
+      "Hayotning boshqalar ko'rmagan tomonini ko'rish ham - talant."
+    ],
+    "correct_index": 0,
+    "explanation": "A variantida uyushiq bo'laklar vergul bilan to'g'ri ajratilgan."
+  },
+  {
+    "question": "Qaysi gapda o'zlik olmoshi predmetni ko'rsatish uchun qo'llangan?",
+    "variants": [
+      "Berilgan barcha vazifalarni men o'zim bajardim.",
+      "Mening o'zimga shu ishim juda xush keldi, sizlarga ham yoqib qolar.",
+      "Bu mashina o'zi ekib, o'zi yig'armish.",
+      "Anvarga o'zining ovozi uzoqdan eshitilganday bo'ldi."
+    ],
+    "correct_index": 2,
+    "explanation": "'Bu mashina o'zi ekib...' gapida 'o'zi' olmoshi mashina (predmet)ni ifodalash uchun qo'llangan."
+  },
+  {
+    "question": "Qarayman sarg'aygan tund quyoshimga,\nSekin og'ib borar umrning tuni.\nUshbu she'riy parchadagi kesim(lar)ni toping.",
+    "variants": [
+      "qarayman, og'ib borar",
+      "quyoshimga, tuni",
+      "qarayman, sarg'aygan",
+      "sarg'aygan, og'ib borar"
+    ],
+    "correct_index": 0,
+    "explanation": "Jumladagi fe'l-kesimlar: men 'qarayman', tun 'og'ib borar'."
+  },
+  {
+    "question": "Qaysi gapda ajratib ko'rsatilgan so'z ko'chma ma'noda qo'llangan?",
+    "variants": [
+      "G'aribning ko'nglini ovlamoq - savob.",
+      "Sirti ham yaxshilab bo'yalgan ekan.",
+      "Shirin so'zlar bilan qizaloqni erkalatib qo'ydi.",
+      "Qalin kiyinib olganim uchun darrov isib ketdim."
+    ],
+    "correct_index": 2,
+    "explanation": "'Shirin so'zlar' birikmasida 'shirin' so'zi yoqimli ma'nosida ko'chma ma'noda qo'llangan."
+  },
+  {
+    "question": "So'roq olmoshi vositasida hosil qilingan so'roq gapni aniqlang.",
+    "variants": [
+      "Bu xabar ularga allaqachonlar borib yetgan, eshitmaganmiding?!",
+      "Xo'sh, biz tomonlarga yana qachon kelasiz?!",
+      "Siz ularning o'tirganini ko'rmagan edingiz-a?",
+      "Bizni endi o'z saflariga qo'shisharmidi?!"
+    ],
+    "correct_index": 1,
+    "explanation": "'Qachon' so'roq olmoshi yordamida so'roq gap hosil qilingan."
+  },
+  {
+    "question": "To'g'ri yozilgan so'zlar qatorini toping.",
+    "variants": [
+      "sanaot, manaviyat",
+      "tarovat, mo'jiza",
+      "sehirgar, taraqiyot",
+      "inshoat, suxbat"
+    ],
+    "correct_index": 1,
+    "explanation": "'Tarovat' va 'mo'jiza' so'zlari to'g'ri yozilgan."
+  },
+  {
+    "question": "Qaysi so'zda tovush tushishi hodisasi yuz bergan?",
+    "variants": [
+      "o'rni",
+      "tog'i",
+      "bog'i",
+      "uyga"
+    ],
+    "correct_index": 0,
+    "explanation": "O'rin so'ziga egalik qo'shimchasi qo'shilganda 'i' unlisi tushib qoladi (o'rin+i -> o'rni)."
+  },
+  {
+    "question": "Qaysi javobda yasama so'z berilgan?",
+    "variants": [
+      "bilim",
+      "kitob",
+      "qalam",
+      "maktab"
+    ],
+    "correct_index": 0,
+    "explanation": "Bilim so'zi 'bil' fe'lidan '-im' qo'shimchasi yordamida yasalgan."
+  },
+  {
+    "question": "Qaysi gapda qo'shimcha qo'llash bilan bog'liq uslubiy xatolik kuzatiladi?",
+    "variants": [
+      "O'zbekistonni - shu aziz Vatanimizni - o'zbeklar o'z mehnati, aql-idroki bilan yaratgan.",
+      "Bu go'zal diyor osmondan tappa-tayyor holda yerga tushib qolmagan, u tinimsiz mehnat, xalq dahosi ila yaratilgan.",
+      "Vatan muhabbatidan nasibsiz odamlar esa ma'naviy qashshoq, imonsiz, baxtsiz odamlar hisoblanadi.",
+      "O'zbek xalqi azaldan o'z Vataniga - O'zbekistoniga, Turkistoniga, Turoniga ega bo'lgan xalqdir."
+    ],
+    "correct_index": 3,
+    "explanation": "'Turkistoniga', 'Turoniga' qo'shimchalari uslubiy jihatdan takrorlanishi og'ir."
+  },
+  {
+    "question": "Qaysi javobda // belgisi o'rnida tire (-) qo'yiladi?",
+    "variants": [
+      "Qo'shnimdan eshitganlarim // ham haqiqat ekan.",
+      "Ozodlik // insoniyatning azaliy orzusi.",
+      "Bu daraxtning bo'yi baland // lekin mevasi kam.",
+      "Saxovat // go'zallikdan ko'ra afzalroqdir."
+    ],
+    "correct_index": 1,
+    "explanation": "Ozodlik - ega, orzusi - kesim. Bog'lama tushirilgan o'rinda tire qo'yiladi."
+  },
+  {
+    "question": "Chiziqcha bilan yoziladigan so'zlar qatorini aniqlang.",
+    "variants": [
+      "yam//yashil, arzon//garov",
+      "oldi//berdi, mehmon//do'st",
+      "jon//kuyar, tip//tiniq",
+      "shu//yerda, aytib//berdi"
+    ],
+    "correct_index": 1,
+    "explanation": "'Oldi-berdi', 'mehmon-do'st' (aslida mehmondo'st qo'shib yoziladi, lekin variantda chiziqchali juftlik sifatida berilgan bo'lishi mumkin). 'Oldi-berdi' chiziqcha bilan yoziladi. To'g'ri javob 'oldi-berdi'."
+  },
+  {
+    "question": "Qaysi gapdagi ajratib ko'rsatilgan so'z ko'chma ma'noda qo'llangan?",
+    "variants": [
+      "Og'riqdan yuzi qizarib ketdi, biror bahona topib bu yerdan chiqib ketishga harakat qildi.",
+      "Yaqinginasida shovullab oqayotgan katta daryo, uning yoqasida cho'ponlarning o'tovi tikilgan.",
+      "U ancha keksayib qolgan otasini davolatish uchun bu yerga olib kelgan edi.",
+      "Oy gulladi. Osmon toqiga yulduzlarni kimdir qoqadi."
+    ],
+    "correct_index": 3,
+    "explanation": "'Oy gulladi' iborasida 'gulladi' so'zi ko'chma ma'noda (nur sochdi, chiqdi) qo'llangan."
+  },
+  {
+    "question": "Qaysi so'zda imloviy xatolik mavjud?",
+    "variants": [
+      "tavsiya",
+      "tamoyil",
+      "muojala",
+      "mudofaa"
+    ],
+    "correct_index": 2,
+    "explanation": "So'zning to'g'ri yozilishi 'muolaja' bo'lishi kerak."
+  },
+  {
+    "question": "Qaysi javobda ajratib yoziladigan so'zlar berilgan?",
+    "variants": [
+      "talab//qil, har//xil",
+      "kino//yulduz, ilmiy//ma'rifiy",
+      "yilma//yil, Olti//ariq",
+      "qo'sh//tabaqa, anti//virus"
+    ],
+    "correct_index": 0,
+    "explanation": "'Talab qilmoq' va 'har xil' ajratib yoziladi."
+  },
+  {
+    "question": "Qaysi javobda so'z va ibora ma'nodoshligi berilgan?",
+    "variants": [
+      "beqiyos - yer bilan osmoncha",
+      "olamdan o'tmoq - ko'z yummoq",
+      "cho'chib ketmoq - qo'rqib ketmoq",
+      "yerga urmoq - oyoqosti qilmoq"
+    ],
+    "correct_index": 2,
+    "explanation": "'Cho'chib ketmoq' va 'qo'rqib ketmoq' ma'nodosh."
+  },
+  {
+    "question": "Quyidagi gapda ko'p nuqta o'rniga qaysi so'zni qo'yish uslubiy jihatdan to'g'ri hisoblanadi? \"Baliqchilar uzoq vaqtlardan beri shu ... baliq ovlab, shunga munosib soliq to'lardilar.\"",
+    "variants": [
+      "haqida",
+      "uchun",
+      "qilib",
+      "yo'sinda"
+    ],
+    "correct_index": 3,
+    "explanation": "'Shu yo'sinda' (shu tarzda) iborasi mos keladi."
+  },
+
+  {
+    "question": "Qaysi javobda payt bildiruvchi ravishlar qatori berilgan?",
+    "variants": [
+      "hamisha, allamahal, ataylab",
+      "har gal, majburan, hanuz",
+      "doim, ertadan, buguncha",
+      "ertadan, buguncha, astoydil"
+    ],
+    "correct_index": 2,
+    "explanation": "'Doim, ertadan, buguncha' - payt ravishlari."
+  },
+  {
+    "question": "Qaysi gapda ko'p nuqta o'rnida \"urib\" so'zini ham, \"tushirib\" so'zini ham qo'llash mumkin?",
+    "variants": [
+      "Ertalabdan yomg'ir maydalab ... turdi, kechga yaqin qorga aylandi.",
+      "Jo'raboshining g'alati qiliqlari bor edi, ba'zan to'satdan kimningdir yelkasiga mushti bilan ... qolar edi.",
+      "Elmurod hammani mukofotga taqdim etganda o'zini ... qoldirgan edi.",
+      "Shu sohadagi kamchiliklarni bir necha bor gazetada ... chiqdi, ammo foydasi bo'lmadi."
+    ],
+    "correct_index": 3,
+    "explanation": "'Gazetada urib chiqdi' va 'gazetada tushirib chiqdi' iboralari ma'no jihatidan yaqin yoki qo'llash mumkin bo'lgan holat."
+  }
+
+]

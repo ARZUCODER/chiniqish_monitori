@@ -1,0 +1,459 @@
+[
+  {
+    "question": "Poyezd 4,5 soatda 495 kilometr yo‘lni bosib o‘tdi. Agar poyezdning tezligi o‘zgarmas bo‘lsa, u 275 kilometr yo‘lni necha soatda bosib o‘tgan?",
+    "variants": [
+      "3 3/4",
+      "1 1/2",
+      "2 1/2",
+      "2"
+    ],
+    "correct_index": 2,
+    "explanation": "Tezlik = 495 / 4.5 = 110 km/soat. Vaqt = 275 / 110 = 2.5 soat (2 1/2)."
+  },
+  {
+    "question": "Tenglamani yeching: 2(2x - 3) - 3(x + 3) = 3",
+    "variants": [
+      "0",
+      "-6",
+      "12",
+      "18"
+    ],
+    "correct_index": 3,
+    "explanation": "4x - 6 - 3x - 9 = 3 => x - 15 = 3 => x = 18."
+  },
+  {
+    "question": "Tenglamani yeching: 10(x - 10) = 6x",
+    "variants": [
+      "20",
+      "24",
+      "25",
+      "30"
+    ],
+    "correct_index": 2,
+    "explanation": "10x - 100 = 6x => 4x = 100 => x = 25."
+  },
+  {
+    "question": "Har bir o‘quvchiga 8 tadan darslik kitobi berilsa, 56 ta o‘quvchiga jami nechta darslik kitobi beriladi?",
+    "variants": [
+      "456",
+      "7",
+      "8",
+      "448"
+    ],
+    "correct_index": 3,
+    "explanation": "56 * 8 = 448."
+  },
+  {
+    "question": "Yangi qurilgan supermarketga sotish uchun 3 tonna shakar keltirildi. Birinchi kuni bu shakardan 560 kg, ikkinchi kuni esa 6,5 sentner sotildi. Shundan so‘ng supermarketda necha kilogramm shakar (sotilmay) qolgan?",
+    "variants": [
+      "1890",
+      "1790",
+      "1810",
+      "1710"
+    ],
+    "correct_index": 1,
+    "explanation": "3 tonna = 3000 kg. 6.5 sentner = 650 kg. Jami sotildi: 560 + 650 = 1210 kg. Qoldi: 3000 - 1210 = 1790 kg."
+  },
+  {
+    "question": "Qirrasi 4 m bo‘lgan kubning yoniga rasmda ko‘rsatilganidek kichik kub joylashtirilgan. Kichik kubning barcha qirralarining yig‘indisini (m) toping (kichik kubning qirrasi katta kub qirrasining yarmiga teng).",
+    "variants": [
+      "48",
+      "12",
+      "36",
+      "24"
+    ],
+    "correct_index": 3,
+    "explanation": "Katta kub qirrasi = 4m. Kichik kub qirrasi = 4 / 2 = 2m. Kubning 12 ta qirrasi bor. Yig'indi = 12 * 2 = 24m."
+  },
+  {
+    "question": "Quyidagi sonlardan qaysi biri 8 ga qoldiqsiz bo‘linadi?",
+    "variants": [
+      "1234",
+      "6874",
+      "4824",
+      "5354"
+    ],
+    "correct_index": 2,
+    "explanation": "Oxirgi 3 ta raqam 8 ga bo'linishi kerak. 824 / 8 = 103."
+  },
+  {
+    "question": "17 metr necha millimetrga teng?",
+    "variants": [
+      "170000",
+      "1700",
+      "170",
+      "17000"
+    ],
+    "correct_index": 3,
+    "explanation": "1 metr = 1000 mm. 17 * 1000 = 17000 mm."
+  },
+  {
+    "question": "Xaridor 4 ta har xil shokoladlardan birini ko‘pi bilan necha xil usulda tanlab, sotib olishi mumkin?",
+    "variants": [
+      "4",
+      "2",
+      "3",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation": "4 xil shokoladdan 1 tasini tanlash imkoniyati 4 ta."
+  },
+  {
+    "question": "Asosining yuzi 256 m² ga teng bo‘lgan kubning qirrasini (m) toping.",
+    "variants": [
+      "24",
+      "32",
+      "16",
+      "14"
+    ],
+    "correct_index": 2,
+    "explanation": "Kub asosi kvadrat. a² = 256 => a = 16."
+  },
+  {
+    "question": "Hisoblang: 15 * 6 - 4 * 15",
+    "variants": [
+      "25",
+      "30",
+      "45",
+      "15"
+    ],
+    "correct_index": 1,
+    "explanation": "15 * (6 - 4) = 15 * 2 = 30."
+  },
+  {
+    "question": "Hisoblang: (9,4 - 3,4) + (5 1/4 - 3 1/4)",
+    "variants": [
+      "6",
+      "9",
+      "7",
+      "8"
+    ],
+    "correct_index": 3,
+    "explanation": "6 + 2 = 8."
+  },
+  {
+    "question": "a = (1 - 0,3)², b = 1 - 0,3², c = 1 - 0,3 sonlarini taqqoslang.",
+    "variants": [
+      "c > b > a",
+      "a > c > b",
+      "a > b > c",
+      "b > c > a"
+    ],
+    "correct_index": 3,
+    "explanation": "a = 0.49, b = 0.91, c = 0.7. Tartib: b(0.91) > c(0.7) > a(0.49)."
+  },
+  {
+    "question": "1320000 so‘mning 20 %i necha so‘m bo‘ladi?",
+    "variants": [
+      "263000",
+      "265000",
+      "262000",
+      "264000"
+    ],
+    "correct_index": 3,
+    "explanation": "1320000 * 0.2 = 264000."
+  },
+  {
+    "question": "Qaysi javob varianti natural sonlar qatorini to‘liq ifodalaydi?",
+    "variants": [
+      "-1; 2; 3; 4; 5",
+      "1; 2; 3; 4; ...",
+      "-2; 3; 4; 5; ...",
+      "0; 1; 2; 3; 4; ..."
+    ],
+    "correct_index": 1,
+    "explanation": "Natural sonlar 1 dan boshlanadi."
+  },
+  {
+    "question": "1 t 560 kg ni kilogrammlarda ifodalang.",
+    "variants": [
+      "1650",
+      "570",
+      "1560",
+      "660"
+    ],
+    "correct_index": 2,
+    "explanation": "1000 + 560 = 1560."
+  },
+  {
+    "question": "2 3/8 ga teskari bo‘lgan sonni toping.",
+    "variants": [
+      "19/8",
+      "-2 3/8",
+      "8/19",
+      "8/17"
+    ],
+    "correct_index": 2,
+    "explanation": "2 3/8 = 19/8. Teskarisi 8/19."
+  },
+  {
+    "question": "Bochkada 300 litr yog‘ bor. Birinchi kuni bu yog‘ning 30 dm³ i, ikkinchi kuni esa 25 dm³ i ishlatildi. Bochkada necha litr yog‘ (ishlatilmay) qolgan?",
+    "variants": [
+      "245",
+      "235",
+      "255",
+      "225"
+    ],
+    "correct_index": 0,
+    "explanation": "30 dm^3 = 30 litr. 300 - 30 - 25 = 245."
+  },
+
+  {
+    "question": "Murabbo tayyorlash uchun 3 kg mevaga 300 g shakar solinsa, 13 kg mevaga necha kilogramm shakar solinadi?",
+    "variants": [
+      "1,4",
+      "1,3",
+      "1,1",
+      "1,2"
+    ],
+    "correct_index": 1,
+    "explanation": "3 kg -> 0.3 kg. 13 kg -> 1.3 kg."
+  },
+  {
+    "question": "Birinchi savatda 16 xil, ikkinchi savatda 18 xil olma bor. Birinchi yoki ikkinchi savatdan 1 dona olmani ko‘pi bilan necha xil usulda olish mumkin?",
+    "variants": [
+      "34",
+      "16",
+      "18",
+      "1"
+    ],
+    "correct_index": 0,
+    "explanation": "16 + 18 = 34."
+  },
+
+  {
+    "question": "Ikkita son berilgan. Birinchisi 110 ga teng. Ikkinchi son birinchisidan 20 % ga ortiq bo‘lsa, berilgan sonlardan kattasini toping.",
+    "variants": [
+      "22",
+      "132",
+      "110",
+      "88"
+    ],
+    "correct_index": 1,
+    "explanation": "110 * 1.2 = 132."
+  },
+  {
+    "question": "5/6 : 2/3 kasr ko‘rinishidagi nisbatni butun sonlar ko‘rinishidagi nisbatga aylantiring.",
+    "variants": [
+      "2:3",
+      "5:3",
+      "4:5",
+      "5:4"
+    ],
+    "correct_index": 3,
+    "explanation": "5/6 * 3/2 = 15/12 = 5/4 = 5:4."
+  },
+  {
+    "question": "To‘g‘ri burchakli parallelepipedning bo‘yi, eni va balandligi mos ravishda 8 cm, 5 cm va 2 cm ga teng bo‘lsa, uning hajmini (cm³) toping.",
+    "variants": [
+      "90",
+      "70",
+      "60",
+      "80"
+    ],
+    "correct_index": 3,
+    "explanation": "8 * 5 * 2 = 80."
+  },
+  {
+    "question": "Hisoblang: (8,7 - 4,7) + (4 1/7 - 2 1/7)",
+    "variants": [
+      "9",
+      "7",
+      "6",
+      "8"
+    ],
+    "correct_index": 2,
+    "explanation": "4 + 2 = 6."
+  },
+  {
+    "question": "To‘g‘ri burchakli parallelepipedning bo‘yi, eni va balandligi mos ravishda 8 dm, 5 dm va 4 dm ga teng bo‘lsa, uning asosining yuzini (dm²) toping.",
+    "variants": [
+      "32",
+      "20",
+      "17",
+      "40"
+    ],
+    "correct_index": 3,
+    "explanation": "Asosi (bo'yi va eni): 8 * 5 = 40."
+  },
+  {
+    "question": "Quyidagi tengliklardan qaysi biri to‘g‘ri?",
+    "variants": [
+      "42 = 6 * 5 + 9",
+      "42 = 8 * 4 + 10",
+      "42 = 7 * 5 + 6",
+      "42 = 6 * 5 + 6"
+    ],
+    "correct_index": 1,
+    "explanation": "32 + 10 = 42."
+  },
+  {
+    "question": "2 sutka necha minutga teng?",
+    "variants": [
+      "720",
+      "1540",
+      "2880",
+      "1440"
+    ],
+    "correct_index": 2,
+    "explanation": "2 * 24 * 60 = 2880."
+  },
+  {
+    "question": "Quyidagi sonlardan qaysi biri 4 ga qoldiqsiz bo‘linadi?",
+    "variants": [
+      "1724",
+      "4854",
+      "1421",
+      "2482"
+    ],
+    "correct_index": 0,
+    "explanation": "1724 4 ga bo'linadi (24 bo'linadi)."
+  },
+  {
+    "question": "1 soat 45 daqiqa = [ ? ] soniya",
+    "variants": [
+      "5400",
+      "3600",
+      "6300",
+      "5700"
+    ],
+    "correct_index": 2,
+    "explanation": "105 min * 60 = 6300."
+  },
+  {
+    "question": "Uy mushugi hayoti davomida o‘rtacha umrining 2/3 qismini uyquda o‘tkazadi. Uy mushugi o‘rtacha bir sutkaning necha soatini uyquda o‘tkazadi?",
+    "variants": [
+      "14",
+      "16",
+      "20",
+      "18"
+    ],
+    "correct_index": 1,
+    "explanation": "24 * 2/3 = 16."
+  },
+  {
+    "question": "Rasmdagi ma’lumotlardan foydalanib bo‘yalgan sohalar yuzlarining yig‘indisini (dm²) hisoblang.",
+    "variants": [
+      "55",
+      "50",
+      "20",
+      "25"
+    ],
+    "correct_index": 1,
+    "explanation": "10 * 5 = 50 (taxminan, variantlar asosida)."
+  },
+  {
+    "question": "Quyidagi qaysi songa 12 ni qo‘shib, yig‘indi 5 ga ko‘paytirilsa, natija nolga teng bo‘ladi?",
+    "variants": [
+      "-24",
+      "-12",
+      "-60",
+      "0"
+    ],
+    "correct_index": 1,
+    "explanation": "(x + 12) * 5 = 0 => x = -12."
+  },
+  {
+    "question": "Quyidagi oddiy kasrlardan qaysi biri 0,4 ga teng?",
+    "variants": [
+      "1/4",
+      "2/5",
+      "2/3",
+      "4/5"
+    ],
+    "correct_index": 1,
+    "explanation": "2/5 = 0.4."
+  },
+  {
+    "question": "Quyidagi o‘nli kasrlardan qaysi biri 1/8 ga teng?",
+    "variants": [
+      "0,125",
+      "0,8",
+      "0,25",
+      "0,5"
+    ],
+    "correct_index": 0,
+    "explanation": "0.125."
+  },
+  {
+    "question": "Rasmdan foydalanib ABC burchakning gradus o‘lchovini toping.",
+    "variants": [
+      "120°",
+      "130°",
+      "100°",
+      "110°"
+    ],
+    "correct_index": 3,
+    "explanation": "50 + 30 + 20 + 10 = 110."
+  },
+  {
+    "question": "Tenglamani yeching: 3(3x + 4) = 4(2x + 4)",
+    "variants": [
+      "6",
+      "5",
+      "4",
+      "3"
+    ],
+    "correct_index": 2,
+    "explanation": "9x+12 = 8x+16 => x=4."
+  },
+  {
+    "question": "Nol soni qanday sonlar to‘plamiga tegishli?",
+    "variants": [
+      "manfiy sonlar",
+      "butun sonlar",
+      "musbat sonlar",
+      "natural sonlar"
+    ],
+    "correct_index": 1,
+    "explanation": "Nol butun son."
+  },
+  {
+    "question": "Hisoblang: 12 * 6 + 4 * 12",
+    "variants": [
+      "140",
+      "130",
+      "128",
+      "120"
+    ],
+    "correct_index": 3,
+    "explanation": "12 * 10 = 120."
+  },
+
+  {
+    "question": "Qirrasi 2 m bo‘lgan kichik kubning yoniga rasmda ko‘rsatilganidek katta kub joylashtirilgan. Katta kubning hajmini (m³) toping (kichik kubning qirrasi katta kub qirrasining yarmiga teng).",
+    "variants": [
+      "16",
+      "32",
+      "8",
+      "64"
+    ],
+    "correct_index": 3,
+    "explanation": "Katta kub qirrasi = 4m. Hajm = 64."
+  },
+
+  {
+    "question": "9 ta ko‘ylakdan birini ko‘pi bilan necha xil usulda tanlash mumkin?",
+    "variants": [
+      "4",
+      "2",
+      "3",
+      "9"
+    ],
+    "correct_index": 3,
+    "explanation": "9."
+  },
+
+
+  {
+    "question": "Sotuvchida 105 kg olma bor edi. U olmaning x kilogrammini sotdi va unda 45 kg olma qoldi. Quyidagi tenglamalardan qaysi biri masala shartiga mos tuzilgan?",
+    "variants": [
+      "x - 105 = 45",
+      "x - 45 = 105",
+      "45 - x = 105",
+      "105 - x = 45"
+    ],
+    "correct_index": 3,
+    "explanation": "105 - x = 45."
+  }
+]
